@@ -52,11 +52,5 @@
     "fileName": "dizipal-v8.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dizipal-v8.apk",
     "description": "dizipal1599.com – dizi ve film kaynağı (Türkçe altyazı/dublaj)"
-  },
-  {
-    "name": "Altyazılı Diziler",
-    "fileName": "flaxmovies-v1.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/flaxmovies-v1.apk",
-    "description": "flaxmovies.online — TMDB eşleşmeli dizi/film yayın kaynağı (TheMovieBox + VixSrc + Flix2Watch)"
   }
 ]
