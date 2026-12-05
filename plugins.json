@@ -52,5 +52,11 @@
     "fileName": "dizipal-v8.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dizipal-v8.apk",
     "description": "dizipal1599.com – dizi ve film kaynağı (Türkçe altyazı/dublaj)"
+  },
+  {
+    "name": "Alt Yazılı Diziler",
+    "fileName": "fa-v1.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/fa-v1.apk",
+    "description": "flixtaffy.st — VIP (vidsrc) kaynaklı film/dizi yayını, altyazı destekli"
   }
 ]
