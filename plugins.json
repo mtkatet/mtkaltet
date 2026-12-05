@@ -1,14 +1,14 @@
 [
   {
     "name": "YabanciDizi",
-    "fileName": "yabancidizi-v2.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/yabancidizi-v2.apk",
+    "fileName": "yabancidizi-v3.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/yabancidizi-v3.apk",
     "description": "yabancidizi.news — yabancı dizi ve film kaynağı (Türkçe altyazı/dublaj) — v2: cookie çakışması düzeltildi"
   },
   {
     "name": "Ske",
-    "fileName": "ske-v4.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/ske-v4.apk",
+    "fileName": "ske-v5.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/ske-v5.apk",
     "description": "Ske eklentisi"
   },
   {
@@ -43,8 +43,8 @@
   },
   {
     "name": "Filmler",
-    "fileName": "fullhdfilm-v5.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/fullhdfilm-v5.apk",
+    "fileName": "fullhdfilm-v6.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/fullhdfilm-v6.apk",
     "description": "FullHD film kaynağı — v5: Türkçe arama 404 düzeltmesi + çift isim eşleşmesi + vidmoxy packer + vod + başlık düzeltmeleri"
   },
   {
