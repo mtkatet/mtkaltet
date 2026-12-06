@@ -1,56 +1,56 @@
 [
-    {
-        "name": "YabanciDizi",
-        "fileName": "yabancidizi-v2.apk",
-        "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/yabancidizi-v2.apk",
-        "description": "yabancidizi.news — yabancý dizi ve film kaynaðý (Türkçe altyazý/dublaj) — v2: cookie çakýþmasý düzeltildi"
-    },
-    {
-        "name": "Ske",
-        "fileName": "ske-v5.apk",
-        "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/ske-v5.apk",
-        "description": "Ske eklentisi — v5: ayna taraması zaman aşımı + hızlı ayna istemcisi (loadLinks takılma düzeltmesi)"
-    },
-    {
-        "name": "Tabii TV",
-        "fileName": "tabii-v1.apk",
-        "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/tabii-v1.apk",
-        "description": "tabii.com — TRT Tabii dizi/film kaynaðý"
-    },
-    {
-        "name": "Ulusal Kanallar",
-        "fileName": "ulusalkanallar-v1.apk",
-        "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/ulusalkanallar-v1.apk",
-        "description": "Ulusal TV kanallarý canlý yayýn kaynaðý"
-    },
-    {
-        "name": "Canlý Maç Ýzle",
-        "fileName": "macko-v1.apk",
-        "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/macko-v1.apk",
-        "description": "mackolik — canlý maç yayýn kaynaðý"
-    },
-    {
-        "name": "Sinema & Belgesel Kanallarý",
-        "fileName": "geil-v1.apk",
-        "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/geil-v1.apk",
-        "description": "Sinema ve belgesel kanallarý canlý yayýn kaynaðý"
-    },
-    {
-        "name": "Spor Kanallarý",
-        "fileName": "dogumgunu-v1.apk",
-        "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dogumgunu-v1.apk",
-        "description": "Spor kanallarý canlý yayýn kaynaðý"
-    },
-    {
-        "name": "Filmler",
-        "fileName": "fullhdfilm-v5.apk",
-        "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/fullhdfilm-v5.apk",
-        "description": "FullHD film kaynaðý — v5: Türkçe arama 404 düzeltmesi + çift isim eþleþmesi + vidmoxy packer + vod + baþlýk düzeltmeleri"
-    },
-    {
-        "name": "DZP Kaynak",
-        "fileName": "dzp-v2.apk",
-        "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dzp-v2.apk",
-        "description": "dizipal1601.com — dizi ve film kaynağı (Türkçe altyazı/dublaj) — v2: Cloudflare WebView çözümü (yeni uygulama sürümü gerekir)"
-    }
+  {
+    "name": "YabanciDizi",
+    "fileName": "yabancidizi-v2.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/yabancidizi-v2.apk",
+    "description": "yabancidizi.news — yabancý dizi ve film kaynaðý (Türkçe altyazý/dublaj) — v2: cookie çakýþmasý düzeltildi"
+  },
+  {
+    "name": "Ske",
+    "fileName": "ske-v5.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/ske-v5.apk",
+    "description": "Ske eklentisi — v5: ayna taraması zaman aşımı + hızlı ayna istemcisi (loadLinks takılma düzeltmesi)"
+  },
+  {
+    "name": "Tabii TV",
+    "fileName": "tabii-v1.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/tabii-v1.apk",
+    "description": "tabii.com — TRT Tabii dizi/film kaynaðý"
+  },
+  {
+    "name": "Ulusal Kanallar",
+    "fileName": "ulusalkanallar-v1.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/ulusalkanallar-v1.apk",
+    "description": "Ulusal TV kanallarý canlý yayýn kaynaðý"
+  },
+  {
+    "name": "Canlý Maç Ýzle",
+    "fileName": "macko-v1.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/macko-v1.apk",
+    "description": "mackolik — canlý maç yayýn kaynaðý"
+  },
+  {
+    "name": "Sinema & Belgesel Kanallarý",
+    "fileName": "geil-v1.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/geil-v1.apk",
+    "description": "Sinema ve belgesel kanallarý canlý yayýn kaynaðý"
+  },
+  {
+    "name": "Spor Kanallarý",
+    "fileName": "dogumgunu-v1.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dogumgunu-v1.apk",
+    "description": "Spor kanallarý canlý yayýn kaynaðý"
+  },
+  {
+    "name": "Filmler",
+    "fileName": "fullhdfilm-v5.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/fullhdfilm-v5.apk",
+    "description": "FullHD film kaynaðý — v5: Türkçe arama 404 düzeltmesi + çift isim eþleþmesi + vidmoxy packer + vod + baþlýk düzeltmeleri"
+  },
+  {
+    "name": "DZP Kaynak",
+    "fileName": "dzp-v3.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dzp-v3.apk",
+    "description": "dizipal1601.com — dizi ve film kaynağı (Türkçe altyazı/dublaj) — v2: Cloudflare WebView çözümü (yeni uygulama sürümü gerekir)"
+  }
 ]
