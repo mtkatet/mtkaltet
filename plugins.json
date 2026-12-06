@@ -49,8 +49,8 @@
   },
   {
     "name": "MovieLair",
-    "fileName": "movielair-v1.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/movielair-v1.apk",
-    "description": "movielair.cc — film ve dizi kaynağı (TMDB) — StreamWish + VidSrc kaynakları + çok dilli altyazı (natsuki + opensubtitles)"
+    "fileName": "movielair-v2.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/movielair-v2.apk",
+    "description": "movielair.cc — film ve dizi kaynaðý (TMDB) — StreamWish + VidSrc kaynaklarý + çok dilli altyazý (natsuki + opensubtitles) — v2: ölü/CF-bloklu linkler elenir"
   }
 ]
