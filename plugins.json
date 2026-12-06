@@ -49,8 +49,8 @@
   },
   {
     "name": "DiziPal",
-    "fileName": "dizipal-v3.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dizipal-v3.apk",
-    "description": "dizipal1601.com — dizi/film kaynağı — v3: görünmez WebView ile CF çözümü, site hiç açılmaz"
-  }
+    "fileName": "dizipal-v4.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dizipal-v4.apk",
+    "description": "dizipal1601.com — dizi/film kaynağı — v4: görünmez CF çözümü + cookie ile OkHttp, DZP logcat debug"
+}
 ]
