@@ -3,7 +3,7 @@
     "name": "YabanciDizi",
     "fileName": "yabancidizi-v2.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/yabancidizi-v2.apk",
-    "description": "yabancidizi.news — yabancı dizi ve film kaynağı (Türkçe altyazı/dublaj) — v2: cookie çakışması düzeltildi"
+    "description": "yabancidizi.news â€” yabancÃ½ dizi ve film kaynaÃ°Ã½ (TÃ¼rkÃ§e altyazÃ½/dublaj) â€” v2: cookie Ã§akÃ½Ã¾masÃ½ dÃ¼zeltildi"
   },
   {
     "name": "Ske",
@@ -15,48 +15,42 @@
     "name": "Tabii TV",
     "fileName": "tabii-v1.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/tabii-v1.apk",
-    "description": "tabii.com — TRT Tabii dizi/film kaynağı"
+    "description": "tabii.com â€” TRT Tabii dizi/film kaynaÃ°Ã½"
   },
   {
     "name": "Ulusal Kanallar",
     "fileName": "ulusalkanallar-v1.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/ulusalkanallar-v1.apk",
-    "description": "Ulusal TV kanalları canlı yayın kaynağı"
+    "description": "Ulusal TV kanallarÃ½ canlÃ½ yayÃ½n kaynaÃ°Ã½"
   },
   {
-    "name": "Canlı Maç İzle",
+    "name": "CanlÃ½ MaÃ§ Ãzle",
     "fileName": "macko-v1.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/macko-v1.apk",
-    "description": "mackolik — canlı maç yayın kaynağı"
+    "description": "mackolik â€” canlÃ½ maÃ§ yayÃ½n kaynaÃ°Ã½"
   },
   {
-    "name": "Sinema & Belgesel Kanalları",
+    "name": "Sinema & Belgesel KanallarÃ½",
     "fileName": "geil-v1.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/geil-v1.apk",
-    "description": "Sinema ve belgesel kanalları canlı yayın kaynağı"
+    "description": "Sinema ve belgesel kanallarÃ½ canlÃ½ yayÃ½n kaynaÃ°Ã½"
   },
   {
-    "name": "Spor Kanalları",
+    "name": "Spor KanallarÃ½",
     "fileName": "dogumgunu-v1.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dogumgunu-v1.apk",
-    "description": "Spor kanalları canlı yayın kaynağı"
+    "description": "Spor kanallarÃ½ canlÃ½ yayÃ½n kaynaÃ°Ã½"
   },
   {
     "name": "Filmler",
     "fileName": "fullhdfilm-v5.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/fullhdfilm-v5.apk",
-    "description": "FullHD film kaynağı — v5: Türkçe arama 404 düzeltmesi + çift isim eşleşmesi + vidmoxy packer + vod + başlık düzeltmeleri"
+    "description": "FullHD film kaynaÃ°Ã½ â€” v5: TÃ¼rkÃ§e arama 404 dÃ¼zeltmesi + Ã§ift isim eÃ¾leÃ¾mesi + vidmoxy packer + vod + baÃ¾lÃ½k dÃ¼zeltmeleri"
   },
   {
     "name": "DiziPal",
     "fileName": "dizipal-v8.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dizipal-v8.apk",
-    "description": "dizipal1599.com – dizi ve film kaynağı (Türkçe altyazı/dublaj)"
-  },
-  {
-    "name": "Altyazılı Diziler",
-    "fileName": "fa-v7.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/fa-v7.apk",
-    "description": "flixtaffy.st - VIP + Server 2 (111movies/vidqueen) kaynaklari, cok dilli altyazi; v7: VIP cokerse otomatik Server 2, logcat teshis"
+    "description": "dizipal1599.com â€“ dizi ve film kaynaÃ°Ã½ (TÃ¼rkÃ§e altyazÃ½/dublaj)"
   }
 ]
