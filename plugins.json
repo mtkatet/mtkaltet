@@ -48,9 +48,9 @@
     "description": "FullHD film kaynaðý — v5: Türkçe arama 404 düzeltmesi + çift isim eþleþmesi + vidmoxy packer + vod + baþlýk düzeltmeleri"
   },
   {
-    "name": "DiziPal",
-    "fileName": "dizipal-v8.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dizipal-v8.apk",
-    "description": "dizipal1599.com – dizi ve film kaynaðý (Türkçe altyazý/dublaj)"
+    "name": "DZP Kaynak",
+    "fileName": "dzp-v1.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dzp-v1.apk",
+    "description": "dizipal1601.com — dizi ve film kaynağı (Türkçe altyazı/dublaj) — v1"
   }
 ]
