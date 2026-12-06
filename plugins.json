@@ -49,8 +49,8 @@
     },
     {
         "name": "DZP Kaynak",
-        "fileName": "dzp-v1.apk",
-        "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dzp-v1.apk",
-        "description": "dizipal1601.com — dizi ve film kaynağı (Türkçe altyazı/dublaj) — v1"
+        "fileName": "dzp-v2.apk",
+        "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dzp-v2.apk",
+        "description": "dizipal1601.com — dizi ve film kaynağı (Türkçe altyazı/dublaj) — v2: Cloudflare WebView çözümü (yeni uygulama sürümü gerekir)"
     }
 ]
