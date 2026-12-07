@@ -52,5 +52,11 @@
     "fileName": "TVDizileri-v2.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/TVDizileri-v2.apk",
     "description": "tvdiziler.tv — Türkçe dizi/film kaynağı"
+  },
+  {
+    "name": "Puhu TV",
+    "fileName": "PHTV-v1.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/PHTV-v1.apk",
+    "description": "puhutv.com — Türkçe dizi/film kaynağı"
   }
 ]
