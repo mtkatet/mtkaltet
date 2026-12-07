@@ -73,8 +73,8 @@
   },
   {
     "name": "Otomatik Yayın",
-    "fileName": "OtomatikKaynak.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/OtomatikKaynak.apk",
+    "fileName": "OtomatikKaynak-v1.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/OtomatikKaynak-v1.apk",
     "description": "Otomatik kaynak — çoklu sağlayıcı (Puhu TV, PLT Dizileri, SetFilm, TV Dizileri) tek eklentide"
   }
 ]
