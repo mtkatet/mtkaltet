@@ -58,5 +58,11 @@
     "fileName": "PHTV-v1.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/PHTV-v1.apk",
     "description": "puhutv.com — Türkçe dizi/film kaynağı"
+  },
+  {
+    "name": "SetFilm",
+    "fileName": "SetFilmIzle-v1.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/SetFilmIzle-v1.apk",
+    "description": "setfilmizle.ltd — Türkçe dizi/film kaynağı"
   }
 ]
