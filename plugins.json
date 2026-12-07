@@ -1,15 +1,9 @@
 [
   {
-    "name": "YabanciDizi",
-    "fileName": "yabancidizi-v2.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/yabancidizi-v2.apk",
-    "description": "yabancidizi.news — yabancý dizi ve film kaynaðý (Türkçe altyazý/dublaj) — v2: cookie çakýþmasý düzeltildi"
-  },
-  {
-    "name": "Ske",
-    "fileName": "ske-v7.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/ske-v7.apk",
-    "description": "Ske eklentisi — v7: referer'daki Türkçe karakter (Ömür-Usta gibi) ExoPlayer'ı çökertiyordu — percent-encode düzeltmesi"
+    "name": "Otomatik Yayın",
+    "fileName": "OtomatikKaynak-v1.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/OtomatikKaynak-v1.apk",
+    "description": "Otomatik kaynak — 7 sağlayıcı tek eklentide (PLT Dizileri, SetFilm, TV Dizileri, YabanciDizi, Filmler, Puhu TV, Ske)"
   },
   {
     "name": "Tabii TV",
@@ -40,41 +34,5 @@
     "fileName": "dogumgunu-v1.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dogumgunu-v1.apk",
     "description": "Spor kanallarý canlý yayýn kaynaðý"
-  },
-  {
-    "name": "Filmler",
-    "fileName": "fullhdfilm-v5.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/fullhdfilm-v5.apk",
-    "description": "FullHD film kaynaðý — v5: Türkçe arama 404 düzeltmesi + çift isim eþleþmesi + vidmoxy packer + vod + baþlýk düzeltmeleri"
-  },
-  {
-    "name": "TV Dizileri",
-    "fileName": "TVDizileri-v3.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/TVDizileri-v3.apk",
-    "description": "tvdiziler.tv — Türkçe dizi/film kaynağı"
-  },
-  {
-    "name": "Puhu TV",
-    "fileName": "PHTV-v1.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/PHTV-v1.apk",
-    "description": "puhutv.com — Türkçe dizi/film kaynağı"
-  },
-  {
-    "name": "SetFilm",
-    "fileName": "SetFilmIzle-v1.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/SetFilmIzle-v1.apk",
-    "description": "setfilmizle.ltd — Türkçe dizi/film kaynağı"
-  },
-  {
-    "name": "PLT Dizileri",
-    "fileName": "PLTDizileri-v3.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/PLTDizileri-v3.apk",
-    "description": "dizipalorjinal27.com — Türkçe dizi/film kaynağı"
-  },
-  {
-    "name": "Otomatik Yayın",
-    "fileName": "OtomatikKaynak-v1.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/OtomatikKaynak-v1.apk",
-    "description": "Otomatik kaynak — çoklu sağlayıcı (Puhu TV, PLT Dizileri, SetFilm, TV Dizileri) tek eklentide"
   }
 ]
