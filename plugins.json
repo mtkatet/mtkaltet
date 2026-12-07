@@ -7,9 +7,9 @@
   },
   {
     "name": "Ske",
-    "fileName": "ske-v6.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/ske-v6.apk",
-    "description": "Ske eklentisi — v6: ses varyantları (dubbingList) kaynak olarak seçilebilir + varyant altyazıları ses adıyla etiketlenir"
+    "fileName": "ske-v7.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/ske-v7.apk",
+    "description": "Ske eklentisi — v7: referer'daki Türkçe karakter (Ömür-Usta gibi) ExoPlayer'ı çökertiyordu — percent-encode düzeltmesi"
   },
   {
     "name": "Tabii TV",
