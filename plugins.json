@@ -58,11 +58,5 @@
     "fileName": "PHTV-v1.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/PHTV-v1.apk",
     "description": "puhutv.com — Türkçe dizi/film kaynağı"
-  },
-  {
-    "name": "Karma",
-    "fileName": "karma-v1.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/karma-v1.apk",
-    "description": "Karma — çoklu kaynak eklentisi (jetfilmizle, webteizle, hdfilmizle, hdfilmcehennemi, dizipal)"
   }
 ]
