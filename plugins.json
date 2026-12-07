@@ -46,11 +46,5 @@
     "fileName": "fullhdfilm-v5.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/fullhdfilm-v5.apk",
     "description": "FullHD film kaynaðý — v5: Türkçe arama 404 düzeltmesi + çift isim eþleþmesi + vidmoxy packer + vod + baþlýk düzeltmeleri"
-  },
-  {
-    "name": "MovieLair",
-    "fileName": "movielair-v3.apk",
-    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/movielair-v3.apk",
-    "description": "movielair.cc — İngilizce film/dizi kaynağı (TMDB katalog + cinezo embed)"
   }
 ]
