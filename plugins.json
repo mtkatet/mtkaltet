@@ -64,5 +64,11 @@
     "fileName": "SetFilmIzle-v1.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/SetFilmIzle-v1.apk",
     "description": "setfilmizle.ltd — Türkçe dizi/film kaynağı"
+  },
+  {
+    "name": "PLT Dizileri",
+    "fileName": "PLTDizileri-v1.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/PLTDizileri-v1.apk",
+    "description": "dizipalorjinal27.com — Türkçe dizi/film kaynağı"
   }
 ]
