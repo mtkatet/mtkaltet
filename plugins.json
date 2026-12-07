@@ -46,5 +46,11 @@
     "fileName": "fullhdfilm-v5.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/fullhdfilm-v5.apk",
     "description": "FullHD film kaynaðý — v5: Türkçe arama 404 düzeltmesi + çift isim eþleþmesi + vidmoxy packer + vod + baþlýk düzeltmeleri"
+  },
+  {
+    "name": "DiziPal",
+    "fileName": "DiziPal-v1.apk",
+    "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/DiziPal-v1.apk",
+    "description": "dizipal1601.com — Türkçe dizi/film kaynağı — Cloudflare doğrulaması WebView ile aşılır"
   }
 ]
