@@ -34,5 +34,11 @@
     "fileName": "dogumgunu-v1.apk",
     "downloadUrl": "https://github.com/mtkatet/mtkaltet/releases/download/v1/dogumgunu-v1.apk",
     "description": "Spor kanalları canlı yayın kaynağı"
+  },
+  {
+    "name": "Filmler Diziler",
+    "fileName": "manifest.json",
+    "downloadUrl": "https://raw.githubusercontent.com/habitatclub/lama-tv/main/manifest.json",
+    "description": "Lama TV — Türkçe film/dizi scraper paketi (izlelan 1.14.670)"
   }
 ]
